@@ -1,60 +1,139 @@
-## Hi there 👋
+# 👋 Namaskar 🙏🏻, I'm Santanu Bhattacharya <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"> </h2>
 
-<!--
-**qisantanu/qisantanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
-Here are some ideas to get you started:
+### Engineering Leader • Backend / Full-Stack Engineer • Ruby on Rails • Cloud & Production Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Namaskar 🙏🏻, I'm Santanu Bhattacharya! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-<p><em>Working at <a href="(https://www.quantuminventions.com/)">QI
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+I'm a **Web Team Manager and hands-on software engineer** with 15+ years of experience building, maintaining, and evolving production software.
 
-```css
-#qisantanu { 
-  position: Kolkata; 
-  height: 172cm; 
-  display: boy; 
-  background: Software 🔨; 
-  color: #EEDBD1 
-}
-```
+I enjoy working where **engineering meets real-world operational problems** — designing systems, debugging production issues, improving performance, modernizing legacy applications, and helping teams ship reliable software.
 
-### 📊 Github stats and Achievements
+> **Build it. Understand it. Operate it. Improve it.**
 
-#### Primary
-![qisantanu's Streak](https://github-readme-streak-stats.herokuapp.com/?user=qisantanu&theme=vue-dark&hide_border=false)
+---
 
-#### Secondary
-![qisantanu's Streak](https://github-readme-streak-stats.herokuapp.com/?user=santattech&theme=vue-dark&hide_border=false)
+## 🚀 What I Do
 
-<!-- ![My github stats](https://github-readme-stats.vercel.app/api?username=qisantanu&show_icons=true&theme=radical)  -->
+* 👨‍💻 Lead and mentor **web engineering teams**
+* 🛠️ Still hands-on with **backend and full-stack development**
+* 🏗️ Design and maintain **production-grade distributed systems**
+* ☁️ Work with **AWS and cloud-native architectures**
+* ⚡ Focus on **performance, reliability, scalability and maintainability**
+* 🔍 Investigate production issues and understand systems end-to-end
+* 🔐 Care about **security, observability and operational impact**
+* 🤖 Exploring and adopting an **AI-first approach to software engineering**
 
- [![trophy](https://github-profile-trophy.vercel.app/?username=qisantanu&theme=juicyfresh&no-frame=true&row=1&&margin-w=20)](https://github-profile-trophy.vercel.app/?username=qisantanu&theme=juicyfresh&no-frame=true&row=1&&margin-w=20)
-<br/>
+I tend to ask questions like:
 
- ![qisantanu's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=qisantanu&theme=vue-dark&show_icons=true&hide_border=false&layout=compact)
- 
- ![santattech's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=santattech&theme=vue-dark&show_icons=true&hide_border=false&layout=compact)
+> *Will this break in production?*
+> *How do we prove it works?*
+> *What happens when traffic increases?*
+> *How will we monitor it?*
+> *What is the operational impact?*
 
- <!-- [![Top Language](https://github-readme-stats.vercel.app/api/top-langs/?username=santattech&theme=vue-dark)](https://github-readme-stats.vercel.app/api/top-langs/?username=santattech&theme=tokyonight) -->
+That's probably the simplest description of how I approach engineering.
 
- ## 📫 Connect with me
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qisantanu)
-[![X](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/santattech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santanu-bhattacharya-37942715/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santattech@gmail.com)
+---
 
-  
-<h1 align='center'>⚡️<i>Stay awesome!</i>⚡️</h1>
+## 🧑‍💻 Technical Stack
 
+### Backend
+
+`Ruby` · `Ruby on Rails` · `JRuby` · `Python` · `FastAPI`
+
+### Frontend
+
+`JavaScript` · `React` · `AngularJS` · `Tailwind CSS` · `Leaflet` · `OpenLayers`
+
+### Cloud & Infrastructure
+
+`AWS` · `ECS` · `Lambda` · `SQS` · `API Gateway` · `CloudFront` · `WAF` · `S3` · `RDS` · `NLB`
+
+### Databases
+
+`Oracle` · `PostgreSQL`
+
+Particularly interested in **database performance, indexing, partitioning and high-volume data ingestion**.
+
+### Application & Enterprise Platforms
+
+`WebLogic` · `WAR/JRuby deployments` · `Linux` · `REST APIs`
+
+### Engineering Practices
+
+`System Design` · `Performance Tuning` · `Production Debugging` · `Observability` · `Security` · `CI/CD` · `Testing` · `Code Review` · `Technical Leadership`
+
+### AI & Modern Engineering
+
+Exploring how **GenAI and AI-assisted development** can improve:
+
+* Developer productivity
+* Code quality
+* Testing
+* Documentation
+* Troubleshooting
+* Technical decision-making
+* Engineering workflows
+
+---
+
+## 🏗️ How I Think About Engineering
+
+I'm not particularly interested in writing code that *just works on my machine*.
+
+I care about what happens **after the code is deployed**.
+
+That means thinking about:
+
+**Reliability → Performance → Security → Observability → Maintainability → Cost**
+
+A feature is only really finished when we understand how it behaves in the real world.
+
+---
+
+## 📊 GitHub
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=qisantanu&theme=vue-dark&hide_border=false" />
+</p>
+
+---
+
+## 🌱 Currently Exploring
+<img align="right" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="180">
+
+* 🤖 Generative AI & AI-assisted software engineering
+* 🐍 Python for modern backend and AI workloads
+* ☁️ Cloud architecture & AWS
+* 📊 Observability and production engineering
+* 🏗️ System design and scalable architectures
+* ⚡ Performance engineering
+* 🔐 Application security
+
+---
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://github.com/qisantanu">
+    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://x.com/santattech">
+    <img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/santanu-bhattacharya-37942715/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+
+⚡️ Building software, solving problems, learning continuously. ⚡️
+
+</h3>
+
+<p align="center">
+  <i>Stay curious. Stay pragmatic. Stay awesome.</i> 🙏🏻
+</p>
